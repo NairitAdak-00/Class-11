@@ -1,0 +1,13 @@
+n1 = 0
+n2 = 1
+list1 = []
+list1.append(n1)
+list1.append(n2)
+for i in range(7):
+  list1.append(n1+n2)
+  n2=n1+n2
+  n1=n2-n1
+tup1=()
+tup1 = tuple(list1)
+print(tup1)
+
