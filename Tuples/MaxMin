@@ -1,0 +1,11 @@
+list1 = []
+check=0
+while check==0:
+  x = input("Enter a number or space to exit")
+  if x==" ":
+    break
+  else:
+   list1.append(x)
+tup1=tuple(list1)
+print("Maximum value is ", max(tup1))
+print("Minimum value is ", min(tup1))
