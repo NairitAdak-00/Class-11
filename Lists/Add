@@ -1,0 +1,17 @@
+list1 = []
+check = 0
+while check==0:
+  x = (input("Enter a number or space to exit"))
+  if (x == " "):
+    break
+  else:
+    list1.append(x)
+list2 = []
+while check==0:
+  x = (input("Enter a number or space to exit"))
+  if (x == " "):
+    break
+  else:
+    list2.append(x)
+list3=list1+list2
+print(list3)
