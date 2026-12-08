@@ -1,0 +1,8 @@
+word = input("Enter a statement")
+list1 = word.split()
+str_tuple = tuple(word)
+prev_min = len(word)
+for i in range(len(list1)):
+  if len(list1[i])<prev_min:
+    prev_min=len(list1[i])
+print("Length of shortest string is ", prev_min)          
