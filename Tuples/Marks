@@ -1,0 +1,18 @@
+students = []
+marks = []
+check=0
+while check==0:
+  x = input("Enter marks for phyiscs or press No to exit")
+  if x=="No":
+    check=check+1
+    break
+  else:
+    marks.append(x)
+    x = input("Enter marks for chemistry or press No to exit")
+    marks.append(x)
+    x = input("Enter marks for maths or press No to exit")
+    marks.append(x)
+    marks = tuple(marks)
+    students.append(marks)
+    marks = []
+print(tuple(students))
