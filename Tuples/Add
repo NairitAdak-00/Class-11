@@ -1,0 +1,19 @@
+list1 = []
+list2 = []
+check = 0
+while check==0:
+  x = input("Enter a number or No to exit")
+  if x== "No":
+    break
+  else:
+    list1.append(x)
+while check==0:
+  x = input("Enter a number or No to exit")
+  if x== "No":
+    break
+  else:
+    list2.append(x)
+list1 = tuple(list1)
+list2 = tuple(list2)
+tup1 = list1+list2
+print(tup1)
