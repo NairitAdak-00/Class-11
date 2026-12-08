@@ -2,6 +2,7 @@ students = []
 marks = []
 check=0
 while check==0:
+  sum = 0
   x = input("Enter marks for phyiscs or press No to exit")
   if x=="No":
     check=check+1
@@ -14,5 +15,7 @@ while check==0:
     marks.append(x)
     marks = tuple(marks)
     students.append(marks)
+    print("Sum of marks is ",sum(marks))
+    print("Average marks is ", sum(marks)/3)
     marks = []
 print(tuple(students))
