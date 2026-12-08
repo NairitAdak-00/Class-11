@@ -3,11 +3,22 @@ n2 = 1
 list1 = []
 list1.append(n1)
 list1.append(n2)
-for i in range(7):
+n = int(input("Enter the digit u want to find"))
+num = 2
+check=-1
+while check==-1:
   list1.append(n1+n2)
+  if n<=list1[num]:
+    break
   n2=n1+n2
   n1=n2-n1
+  num=num+1
 tup1=()
 tup1 = tuple(list1)
-print(tup1)
+if n in tup1:
+  check=tup1.index(n)
+else:
+  check= -1
+print(check)
+
 
