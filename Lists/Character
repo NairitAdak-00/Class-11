@@ -1,0 +1,10 @@
+word = input("Enter a statement")
+list1 = list(word)
+count = 0
+while(list1!=[]):
+  x = list1[0]
+  while x in list1:
+    list1.remove(x)
+    count=count+1
+  print(x, " : ", count)
+  count=0
